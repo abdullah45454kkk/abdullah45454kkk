@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Abdullah Mohamdein</h1>
+<h1 align="center">Hi 👋, I'm Abdullah Mohamden</h1>
 <h3 align="center">Data Engineer & Data Analyst | Software & Backend Background 🚀📊</h3>
 
 <p align="center">
